@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.23.0](https://github.com/fredrikburmester/streamystats/compare/v2.22.3...v2.23.0) (2026-12-13)
+
+
+### Features
+
+* **chat:** add date range to most watched tools ([#647](https://github.com/fredrikburmester/streamystats/issues/647)) ([5ccb839](https://github.com/fredrikburmester/streamystats/commit/5ccb839bbae9ddc6ab980b364502fed3a345a728))
+
+
+### Bug Fixes
+
+* **job-server:** update job result rows instead of leaving stale processing entries ([#648](https://github.com/fredrikburmester/streamystats/issues/648)) ([d4bf261](https://github.com/fredrikburmester/streamystats/commit/d4bf2618cd5d4c897ee22272ef3c16b67114219e))
+
+
+### Performance Improvements
+
+* stop sending embeddings and raw item data to the client ([#649](https://github.com/fredrikburmester/streamystats/issues/649)) ([c193e57](https://github.com/fredrikburmester/streamystats/commit/c193e571c8a2b6a2f55a993cf1eb803c2b8eaa5d))
+
 ## [2.22.3](https://github.com/fredrikburmester/streamystats/compare/v2.22.2...v2.22.3) (2026-11-13)
 
 
